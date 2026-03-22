@@ -1,0 +1,16 @@
+services:
+  ig-monitor:
+    build: .
+    container_name: ig-monitor
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env
+    volumes:
+      - ig-data:/app/data
+    environment:
+      - TZ=Asia/Jakarta
+
+volumes:
+  ig-data:

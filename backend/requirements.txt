@@ -1,0 +1,5 @@
+instagrapi
+flask
+flask-cors
+apscheduler
+python-dotenv

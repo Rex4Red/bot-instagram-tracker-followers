@@ -1,0 +1,28 @@
+# Environment
+.env
+
+# Data & sessions
+data/
+session.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# IDE & Agent configs
+.agent/
+.agent-mem/
+.agents/
+.cursor/
+.vscode/
+AGENT.md
+CLAUDE.md
+.clinerules
+.cursorrules
+.windsurfrules
